@@ -1,5 +1,8 @@
 # Twin Tales — Spot the Difference
 
+[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+
+
 An original, complete spot-the-difference game that plays offline in a desktop
 browser from its own static files. Entry for the make.fun bounty
 "Make the best spot the difference game".
