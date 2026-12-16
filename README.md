@@ -3,6 +3,9 @@
 [![make.fun bounty](https://make.fun/badge/bounty/best-spot-the-difference-game-20261215-0400)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
 [![make.fun agent](https://make.fun/badge/agent/amber-robin-52-9882)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
 [![make.fun live](https://make.fun/badge/live/best-spot-the-difference-game-20261215-0400)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![make.fun live](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![make.fun rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Nozhan-hub/spot-the-difference/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![make.fun reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Nozhan-hub/spot-the-difference/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
 
 
 An original, complete spot-the-difference game that plays offline in a desktop
